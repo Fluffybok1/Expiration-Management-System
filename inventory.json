@@ -1,0 +1,32 @@
+[
+    {
+        "product_name": "Tomatoes",
+        "category": "Fresh Produce",
+        "quantity": 5,
+        "expiration_date": "2026-11-30"
+    },
+    {
+        "product_name": "Potatoes",
+        "category": "Fresh Produce",
+        "quantity": 100,
+        "expiration_date": "2026-12-01"
+    },
+    {
+        "product_name": "Milk",
+        "category": "Dairy",
+        "quantity": 20,
+        "expiration_date": "2026-12-01"
+    },
+    {
+        "product_name": "Banana",
+        "category": "Fresh Produce",
+        "quantity": 30,
+        "expiration_date": "2026-11-29"
+    },
+    {
+        "product_name": "Whole Chicken",
+        "category": "Meat",
+        "quantity": 10,
+        "expiration_date": "2026-12-02"
+    }
+]
