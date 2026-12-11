@@ -1,20 +1,13 @@
 
 import csv
 import time
-
-def exporting_report(sorted_inventory, category_records, overall_summary, OUTPUT_FILE):
-
-    spinner = ["|", "/", "-", "\\"]
-
-    for i in range(12):
-        print(
-            f"\r[{spinner[i % 4]}] Exporting report...",
-            end="",
-            flush=True
-        )
-        time.sleep(0.2)
-
-    with open(OUTPUT_FILE, "w", newline="", encoding="utf-8-sig") as file:
+from file_naming import generate_filename
+#function for exporting the report in csv format
+def exporting_report_csv(sorted_inventory, category_records, overall_summary):
+    
+    output_file = generate_filename("csv")
+    
+    with open(output_file, "w", newline="", encoding="utf-8-sig") as file:
 
         writer = csv.writer(file)
 
@@ -75,4 +68,4 @@ def exporting_report(sorted_inventory, category_records, overall_summary, OUTPUT
         for metric, value in overall_summary.items():
             writer.writerow([metric, value])
 
-    print(f"\rReport successfully exported to {OUTPUT_FILE}!")
+    print(f"\rReport successfully exported to {output_file}!")

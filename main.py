@@ -7,7 +7,7 @@ from product_manager import (
     delete_product
 )
 from reports import generate_report
-from exporting_report import exporting_report 
+from handle_export import handle_export
 
 # Display available inventory management operations.
 def main():
@@ -32,16 +32,8 @@ def main():
         choice = input("\nEnter your choice: ").strip()
 
         if choice == "1":
-            sorted_inventory, category_summary, overall_summary = generate_report(inventory)
-            
-            export_choice = input("""\nDo you want to download this report as CSV file? \n\n1. Yes\n2. No \n\nEnter your choice: """).strip()
-            if export_choice == "1":               
-                print("Exporting report...")
-                exporting_report(sorted_inventory, category_summary, overall_summary, "inventory_report.csv")                                
-            elif export_choice == "2":
-                print("Report download cancelled.")
-            else:
-                print("Invalid choice.")
+            sorted_inventory, category_summary, overall_summary = generate_report(inventory)            
+            handle_export(sorted_inventory, category_summary, overall_summary)
             
         elif choice == "2":
 
