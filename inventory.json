@@ -1,32 +1,44 @@
 [
     {
-        "product_name": "Tomatoes",
-        "category": "Fresh Produce",
-        "quantity": 5,
-        "expiration_date": "2026-11-30"
-    },
-    {
-        "product_name": "Potatoes",
-        "category": "Fresh Produce",
-        "quantity": 100,
-        "expiration_date": "2026-12-01"
-    },
-    {
-        "product_name": "Milk",
+        "product_name": "Fresh Whole Milk (1L)",
         "category": "Dairy",
-        "quantity": 20,
-        "expiration_date": "2026-12-01"
+        "quantity": 12,
+        "expiration_date": "2026-12-15"
     },
     {
-        "product_name": "Banana",
+        "product_name": "Organic Strawberries",
         "category": "Fresh Produce",
-        "quantity": 30,
-        "expiration_date": "2026-11-29"
+        "quantity": 8,
+        "expiration_date": "2026-12-10"
     },
     {
-        "product_name": "Whole Chicken",
+        "product_name": "Canned Sweet Corn",
+        "category": "Canned and Packaged Goods",
+        "quantity": 45,
+        "expiration_date": "2027-04-20"
+    },
+    {
+        "product_name": "Chicken Breast Fillets",
         "category": "Meat",
+        "quantity": 15,
+        "expiration_date": "2026-12-14"
+    },
+    {
+        "product_name": "Frozen Mixed Berries",
+        "category": "Frozen Foods",
+        "quantity": 20,
+        "expiration_date": "2026-12-22"
+    },
+    {
+        "product_name": "Bottled Orange Juice",
+        "category": "Packaged Beverages",
+        "quantity": 30,
+        "expiration_date": "2027-01-15"
+    },
+    {
+        "product_name": "Greek Yogurt Cups",
+        "category": "Dairy",
         "quantity": 10,
-        "expiration_date": "2026-12-02"
+        "expiration_date": "2026-12-08"
     }
 ]
